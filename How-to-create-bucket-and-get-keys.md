@@ -9,7 +9,7 @@ Go to : https://console.scaleway.com/object-storage/buckets
 And then create a bucket with :
 
 Bucket name : unique identifier
-Region : Paris / Amsterdam / Warsaw
+Region : Paris / Amsterdam / Warsaw  
 Set bucket visibility : private
 
 Now head to : https://console.scaleway.com/project/credentials
@@ -85,19 +85,6 @@ Second, create an Private bucket in your B2 account.
 Third, retrieve your Master Application Key and KeyID. 
 
 Use the keyId and the Master application key to build the bucket url b2://[accessKey]:[secretKey]@[B2 bucket name].
-
-1. Start the add-on.
-2. Check the add-on log output to see the result.
-
-If the log doesn't end with an error, the add-on has successfully
-accessed your git repository. Examples of logs you might see if
-there were no errors are: `[Info] Nothing has changed.`,
-`[Info] Something has changed, checking Home-Assistant config...`,
-or `[Info] Local configuration has changed. Restart required.`.
-
-If you made it this far, you might want to let the add-on automatically
-check for updates by setting the `active` field (a subfield of `repeat`)
-to `true` and turning on "Start on boot."
 
 # How to generate GPG key (Optionnal) to encrypt locally before upload
 
