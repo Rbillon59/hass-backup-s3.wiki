@@ -94,15 +94,15 @@ gpg --gen-key
 
 You will be asked a series of questions to configure your keys:
 
-Type of key. Select (1) RSA and RSA (default).
-Size of key. Pressing ENTER will confirm the default size of 2048 bits.
-Key expiration date. By entering 1y, we will create a key that expires after one year.
-Confirm your choices. You can do this by entering y.
-User ID/Real name. Enter your name.
-Email address. Enter your email address.
-Comment. Here, you can enter an optional comment that will be visible with your signature.
-Change (N)ame, ©omment, (E)mail or (O)kay/(Q)uit? Type O if you are ready to proceed.
-Enter passphrase. You will be asked to enter a passphrase here. Be sure to take note of this passphrase. We will refer back to it throughout the rest of this tutorial as your-GPG-key-passphrase.
+Type of key. Select (1) RSA and RSA (default).  
+Size of key. Pressing ENTER will confirm the default size of 2048 bits.  
+Key expiration date. By entering 1y, we will create a key that expires after one year.  
+Confirm your choices. You can do this by entering y.  
+User ID/Real name. Enter your name.  
+Email address. Enter your email address.  
+Comment. Here, you can enter an optional comment that will be visible with your signature.  
+Change (N)ame, ©omment, (E)mail or (O)kay/(Q)uit? Type O if you are ready to proceed.  
+Enter passphrase. You will be asked to enter a passphrase here. Be sure to take note of this passphrase. We will refer back to it throughout the rest of this tutorial as your-GPG-key-passphrase.  
 
 ```bash
 Output
